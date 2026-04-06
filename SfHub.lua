@@ -7138,8 +7138,8 @@ task.spawn(function()
 
     local HTheme = {
         Background = Color3.fromRGB(15,17,22),
-        Accent1 = Color3.fromRGB(232, 116, 170),
-        Accent2 = Color3.fromRGB(255, 190, 214),
+        Accent1 = Color3.fromRGB(255, 215, 0),
+        Accent2 = Color3.fromRGB(255, 235, 59),
         White   = Color3.fromRGB(235,235,245),
         Gray    = Color3.fromRGB(130,130,145),
     }
@@ -8260,8 +8260,8 @@ end
 task.spawn(function()
     local HTheme = {
         Background = Color3.fromRGB(15,17,22),
-        Accent1 = Color3.fromRGB(232, 116, 170),
-        Accent2 = Color3.fromRGB(255, 190, 214),
+        Accent1 = Color3.fromRGB(255, 215, 0),
+        Accent2 = Color3.fromRGB(255, 235, 59),
         White   = Color3.fromRGB(235,235,245),
         Gray    = Color3.fromRGB(130,130,145),
         Success = Color3.fromRGB(30, 150, 90),
