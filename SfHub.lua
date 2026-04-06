@@ -1697,7 +1697,7 @@ task.spawn(function()
     stealCredit.Size = UDim2.new(1, -20, 0, 14)
     stealCredit.Position = UDim2.new(0, 12, 0, 22)
     stealCredit.BackgroundTransparency = 1
-    stealCredit.Text = "@1xhy"
+    stealCredit.Text = "@sulfioxide_"
     stealCredit.Font = Enum.Font.GothamBold
     stealCredit.TextSize = 11
     stealCredit.TextColor3 = Theme.TextSecondary
@@ -4455,7 +4455,7 @@ do
     actionsCredit.Size = UDim2.new(1, -20, 0, 14)
     actionsCredit.Position = UDim2.new(0, 12, 0, 22)
     actionsCredit.BackgroundTransparency = 1
-    actionsCredit.Text = "@1xhy"
+    actionsCredit.Text = "@sulfioxide_"
     actionsCredit.Font = Enum.Font.GothamBold
     actionsCredit.TextSize = 11
     actionsCredit.TextColor3 = Theme.TextSecondary
@@ -7237,7 +7237,7 @@ task.spawn(function()
     brandTextLayout.Padding = UDim.new(0, -2*SCALE)
 
     local title = Instance.new("TextLabel", brandText)
-    title.Text = "SF HUB PRIVATE"
+    title.Text = "Sf Hub"
     title.Font = Enum.Font.GothamBlack
     title.TextSize = 20*SCALE
     title.TextColor3 = HTheme.White
@@ -7250,7 +7250,7 @@ task.spawn(function()
     title.TextYAlignment = Enum.TextYAlignment.Center
 
     local brandCredit = Instance.new("TextLabel", brandText)
-    brandCredit.Text = "@1xhy"
+    brandCredit.Text = "@sulfioxide_"
     brandCredit.Font = Enum.Font.GothamBold
     brandCredit.TextSize = 12*SCALE
     brandCredit.TextColor3 = HTheme.Gray
